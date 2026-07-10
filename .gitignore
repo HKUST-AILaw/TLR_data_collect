@@ -1,0 +1,32 @@
+# Secrets and local env
+.env
+.venv/
+venv/
+.cursor/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Local backup / legacy (not published)
+备份代码/
+TLR_DATA/
+
+# Generated staging and raw downloads (reproducible via collect-*)
+data/staging/*
+!data/staging/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+
+# Large caches and scratch outputs
+data/output/
+*.tar.bz2
+*.zip
+
+# Keep final datasets + PNG figures (Strategy A)
+!data/final/
+!data/final/**
+
+# Plotly HTML previews (regenerate with figures if kaleido unavailable)
+data/final/*.html
